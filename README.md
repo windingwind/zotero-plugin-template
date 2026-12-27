@@ -381,8 +381,8 @@ This section shows the directory structure of a template.
 |-- typings                   # ts typings
 |   `-- global.d.ts
 
-|-- .env                      # enviroment config (do not check into repo)
-|-- .env.example              # template of enviroment config, https://github.com/northword/zotero-plugin-scaffold
+|-- .env                      # environment config (do not check into repo)
+|-- .env.example              # template of environment config, https://github.com/northword/zotero-plugin-scaffold
 |-- .gitignore                # git conf
 |-- .gitattributes            # git conf
 |-- .prettierrc               # prettier conf, https://prettier.io/
